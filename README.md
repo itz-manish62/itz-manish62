@@ -1,7 +1,7 @@
 
 <h1>Hi there, I'm Manish! 👋</h1>
 
-Learning is never done without errors. ⚔️
+Building Skills Today, Creating Impact Tommorrow
 
 ---
 
